@@ -7,7 +7,7 @@ spec:
   project: default
   source:
     repoURL: https://github.com/asmglobal-cloud/asmglobal-platform-os.git
-    targetRevision: release
+    targetRevision: 972d1d1ca0d4b4dcdca0f790c1459bb270c1240b
     path: apps/asm-ai/overlays/stage
   destination:
     server: https://kubernetes.default.svc
