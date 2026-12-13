@@ -6,49 +6,6 @@ metadata:
 
 ---
 
-apiVersion: apps/v1
-kind: Deployment
-
-metadata:
-  name: destiny-academy
-  namespace: education-destiny-academy-dev
-
-spec:
-  replicas: 1
-
-  selector:
-    matchLabels:
-      app: destiny-academy
-
-  template:
-    metadata:
-      labels:
-        app: destiny-academy
-
-    spec:
-      containers:
-
-        - name: destiny-academy
-
-          image: knnrsolomon/education-os:release
-
-          imagePullPolicy: Always
-
-          ports:
-            - containerPort: 80
-
-          env:
-            - name: TENANT_NAME
-              value: "destiny-academy"
-
-            - name: TENANT_OS
-              value: "education"
-
-            - name: TENANT_ENV
-              value: "dev"
-
----
-
 apiVersion: v1
 kind: Service
 
